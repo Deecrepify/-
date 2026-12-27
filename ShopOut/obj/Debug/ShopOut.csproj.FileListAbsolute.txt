@@ -1,0 +1,60 @@
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.csproj.AssemblyReference.cache
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\MainWindow.baml
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\LoginWindow.baml
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\RegisterWindow.baml
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\MainWindow.g.cs
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\AdminWindow.g.cs
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\LoginWindow.g.cs
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\OrdersWindow.g.cs
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\ProductWindow.g.cs
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\RegisterWindow.g.cs
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\SettingsWindow.g.cs
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\App.g.cs
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut_MarkupCompile.cache
+C:\Users\intet\source\repos\ShopOut\ShopOut\bin\Debug\ShopOut.exe.config
+C:\Users\intet\source\repos\ShopOut\ShopOut\bin\Debug\ShopOut.exe
+C:\Users\intet\source\repos\ShopOut\ShopOut\bin\Debug\ShopOut.pdb
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\AdminWindow.baml
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\OrdersWindow.baml
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\ProductWindow.baml
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\SettingsWindow.baml
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.g.resources
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.Properties.Resources.resources
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.csproj.GenerateResource.cache
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.csproj.CoreCompileInputs.cache
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.exe
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.pdb
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\CartWindow.baml
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\CheckoutWindow.baml
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\CartWindow.g.cs
+C:\Users\intet\source\repos\ShopOut\ShopOut\obj\Debug\Pages\CheckoutWindow.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\bin\Debug\ShopOut.exe.config
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\bin\Debug\ShopOut.exe
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\bin\Debug\ShopOut.pdb
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.csproj.AssemblyReference.cache
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\CartWindow.baml
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\CheckoutWindow.baml
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\MainWindow.baml
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\AdminWindow.baml
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\LoginWindow.baml
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\OrdersWindow.baml
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\ProductWindow.baml
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\RegisterWindow.baml
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\SettingsWindow.baml
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\CartWindow.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\CheckoutWindow.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\MainWindow.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\AdminWindow.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\LoginWindow.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\OrdersWindow.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\ProductWindow.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\RegisterWindow.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\Pages\SettingsWindow.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\App.g.cs
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut_MarkupCompile.cache
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.g.resources
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.Properties.Resources.resources
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.csproj.GenerateResource.cache
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.csproj.CoreCompileInputs.cache
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.exe
+C:\Users\Dimasik xD\source\repos\ShopOut\ShopOut\obj\Debug\ShopOut.pdb

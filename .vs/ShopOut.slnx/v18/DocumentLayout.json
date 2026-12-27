@@ -1,0 +1,436 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\mod\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\mod\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\help\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\help\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\help\\sessionmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\help\\sessionmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\help\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\help\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\help\\cartmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\help\\cartmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\settingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\settingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\productwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\productwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\orderswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\orderswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\checkoutwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\checkoutwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\cartwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\cartwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\checkoutwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\checkoutwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\cartwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\cartwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\orderswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\orderswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\productwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\productwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\settingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\settingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\pages\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\pages\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\shopout\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9E4DDF-0ED5-40A7-877B-1443A10E3528}|ShopOut\\ShopOut.csproj|solutionrelative:shopout\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrdersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\OrdersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\OrdersWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\OrdersWindow.xaml.cs",
+              "RelativeToolTip": "ShopOut\\Pages\\OrdersWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:16:20.028Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\ProductWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\ProductWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\ProductWindow.xaml.cs",
+              "RelativeToolTip": "ShopOut\\Pages\\ProductWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:16:02.835Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\RegisterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\RegisterWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\RegisterWindow.xaml.cs",
+              "RelativeToolTip": "ShopOut\\Pages\\RegisterWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T15:52:29.422Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SettingsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\SettingsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\SettingsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\SettingsWindow.xaml.cs",
+              "RelativeToolTip": "ShopOut\\Pages\\SettingsWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:23:21.132Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartManager.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Help\\CartManager.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Help\\CartManager.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Help\\CartManager.cs",
+              "RelativeToolTip": "ShopOut\\Help\\CartManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T15:57:06.322Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Help\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Help\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Help\\DatabaseHelper.cs",
+              "RelativeToolTip": "ShopOut\\Help\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T15:47:39.918Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SessionManage.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Help\\SessionManage.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Help\\SessionManage.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Help\\SessionManage.cs",
+              "RelativeToolTip": "ShopOut\\Help\\SessionManage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:05:31.381Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ThemeManager.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Help\\ThemeManager.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Help\\ThemeManager.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Help\\ThemeManager.cs",
+              "RelativeToolTip": "ShopOut\\Help\\ThemeManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:22:38.884Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Mod\\CartItem.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Mod\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Mod\\CartItem.cs",
+              "RelativeToolTip": "ShopOut\\Mod\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T15:56:23.305Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ShopOut\\Pages\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T15:16:29.609Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CheckoutWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\CheckoutWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\CheckoutWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\CheckoutWindow.xaml.cs",
+              "RelativeToolTip": "ShopOut\\Pages\\CheckoutWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:03:28.986Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CartWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\CartWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\CartWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\CartWindow.xaml.cs",
+              "RelativeToolTip": "ShopOut\\Pages\\CartWindow.xaml.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwBsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T15:58:07.32Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\AdminWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "ShopOut\\Pages\\AdminWindow.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:10:26.782Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrdersWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\OrdersWindow.xaml",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\OrdersWindow.xaml",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\OrdersWindow.xaml",
+              "RelativeToolTip": "ShopOut\\Pages\\OrdersWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-27T16:15:24.367Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\MainWindow.xaml",
+              "RelativeToolTip": "ShopOut\\Pages\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-27T15:16:30.3Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "ShopOut\\Pages\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T15:51:04.827Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CheckoutWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\CheckoutWindow.xaml",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\CheckoutWindow.xaml",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\CheckoutWindow.xaml",
+              "RelativeToolTip": "ShopOut\\Pages\\CheckoutWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-27T16:02:40.485Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CartWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\CartWindow.xaml",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\CartWindow.xaml",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\CartWindow.xaml",
+              "RelativeToolTip": "ShopOut\\Pages\\CartWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-27T15:57:53.109Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\ProductWindow.xaml",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\ProductWindow.xaml",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\ProductWindow.xaml",
+              "RelativeToolTip": "ShopOut\\Pages\\ProductWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-27T16:15:17.199Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SettingsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\SettingsWindow.xaml",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\SettingsWindow.xaml",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\SettingsWindow.xaml",
+              "RelativeToolTip": "ShopOut\\Pages\\SettingsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-27T16:22:02.226Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\RegisterWindow.xaml",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\RegisterWindow.xaml",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\RegisterWindow.xaml",
+              "RelativeToolTip": "ShopOut\\Pages\\RegisterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-27T15:51:59.289Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\AdminWindow.xaml",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\AdminWindow.xaml",
+              "RelativeToolTip": "ShopOut\\Pages\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-27T16:10:11.334Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "ShopOut\\Pages\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\Pages\\LoginWindow.xaml",
+              "RelativeToolTip": "ShopOut\\Pages\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-27T15:50:53.483Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\App.xaml",
+              "RelativeDocumentMoniker": "ShopOut\\App.xaml",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\App.xaml",
+              "RelativeToolTip": "ShopOut\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-27T15:48:10.031Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ShopOut\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Dimasik xD\\source\\repos\\ShopOut\\ShopOut\\App.xaml.cs",
+              "RelativeToolTip": "ShopOut\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T15:48:16.169Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
